@@ -12,12 +12,15 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Tarea2Movil">
         <activity
+<<<<<<< HEAD
             android:name=".Screen4"
             android:exported="false" />
         <activity
             android:name=".Screen3"
             android:exported="false" />
         <activity
+=======
+>>>>>>> 2df392930feb6bc81d0e50951459592e699971f5
             android:name=".Screen2"
             android:exported="false" />
         <activity

@@ -7,19 +7,28 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 2df392930feb6bc81d0e50951459592e699971f5
     <ImageView
         android:id="@+id/imagenBase"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:src="@drawable/inicio_salar"
+<<<<<<< HEAD
         android:scaleType="centerCrop" />
 
+=======
+        tools:layout_editor_absoluteX="107dp"
+        tools:layout_editor_absoluteY="0dp" />
+>>>>>>> 2df392930feb6bc81d0e50951459592e699971f5
 
     <ImageView
         android:id="@+id/postal_salar"
         android:layout_width="156dp"
         android:layout_height="177dp"
+<<<<<<< HEAD
         android:src="@drawable/postal_salar"
         android:rotation="5"
         android:elevation="8dp"
@@ -57,10 +66,39 @@
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:gravity="center">
+=======
+        android:layout_marginTop="48dp"
+        android:src="@drawable/postal_salar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/imagenBase" />
+
+    <LinearLayout
+        android:layout_width="390dp"
+        android:layout_height="400dp"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="238dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="59dp"
+            android:text="Inicio de Sesion"
+            android:textSize="35dp"
+            android:textAlignment="center" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical">
+>>>>>>> 2df392930feb6bc81d0e50951459592e699971f5
 
             <EditText
                 android:id="@+id/edName"
                 android:layout_width="257dp"
+<<<<<<< HEAD
                 android:layout_height="60dp"
                 android:background="@drawable/ic_edit_text"
                 android:padding="16dp"
@@ -68,10 +106,22 @@
                 android:textAlignment="textStart"
                 android:textColor="@color/black"
                 android:layout_marginBottom="20dp" />
+=======
+                android:layout_height="wrap_content"
+                android:layout_marginTop="70dp"
+                android:width="40dp"
+                android:height="40dp"
+                android:background="@drawable/ic_edit_text"
+                android:padding="6dp"
+                android:textColor="@color/blue"
+                android:text="Nombre completo"
+                android:textAlignment="textStart" />
+>>>>>>> 2df392930feb6bc81d0e50951459592e699971f5
 
             <EditText
                 android:id="@+id/edPassword"
                 android:layout_width="257dp"
+<<<<<<< HEAD
                 android:layout_height="60dp"
                 android:background="@drawable/ic_edit_text"
                 android:padding="16dp"
@@ -99,3 +149,36 @@
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
+=======
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:width="40dp"
+                android:height="40dp"
+                android:background="@drawable/ic_edit_text"
+                android:textColor="@color/blue"
+                android:padding="6dp"
+                android:text="Contraseña"
+                android:textAlignment="textStart" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/ic_button"
+                    android:layout_marginTop="90dp"
+                    android:padding="15dp"
+                    android:text="Iniciar Sesion"
+                    />
+
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+>>>>>>> 2df392930feb6bc81d0e50951459592e699971f5
